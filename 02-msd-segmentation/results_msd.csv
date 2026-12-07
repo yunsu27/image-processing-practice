@@ -1,0 +1,3 @@
+task,params_M,val_dice,test_dice,test_dice_per_class,sec_per_epoch
+spleen,7.76,0.9462,0.9667,[0.9667],27.7
+hippo,7.76,0.8834,0.8715,"[0.8746, 0.8684]",5.2
